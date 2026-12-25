@@ -94,7 +94,7 @@ public class Microbe {
     }
 
     public int metabolism() {
-        return (int) Math.ceil(size * 3);
+        return (int) Math.ceil(size * 2);
     }
 
     public void live() {
