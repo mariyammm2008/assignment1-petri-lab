@@ -37,5 +37,11 @@ public class Main {
         System.out.println("Final dish: " + dish);
         System.out.println("Strongest: " + dish.strongest());
         System.out.println("Average energy: " + String.format("%.1f", dish.averageEnergy()));
+        Microbe m1 = new Microbe("Test1", "E.coli", 50, 1.5);
+System.out.println("Metabolism (size 1.5): " + m1.metabolism());
+
+Microbe m2 = new Microbe("Test2", "E.coli", 50, 0.5);
+System.out.println("Metabolism (size 0.5): " + m2.metabolism());
+
     }
 }
